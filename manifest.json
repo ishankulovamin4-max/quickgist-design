@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "QuickGist — Article Summarizer",
+  "description": "Summarize any article into a few clear lines and key points in one click.",
+  "version": "0.1.0",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "QuickGist",
+    "default_popup": "popup.html"
+  }
+}
