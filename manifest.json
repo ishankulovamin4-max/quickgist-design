@@ -8,6 +8,9 @@
     "activeTab",
     "scripting"
   ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
     "default_title": "QuickGist",
     "default_popup": "popup.html"

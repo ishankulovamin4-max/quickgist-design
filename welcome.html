@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to QuickGist</title><style>
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/plus-jakarta-sans-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/jetbrains-mono-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2')}
+:root{--accent-100:#dae4ff;--accent-300:#9cb4ff;--accent-500:#455dc9;--accent-700:#3144ae;--accent-ink:#202d65;--on-accent:#FFFFFF;--bg-page:#FFFFFF;--bg-panel:#F4F7FE;--bg-surface:#FFFFFF;--ink-strong:#0B1220;--ink-muted:#5A6B85;--border:#E7ECF6;--shadow-card:0 2px 8px rgba(13,38,76,.08);--shadow-float:0 34px 80px -24px rgba(20,20,60,.55);--radius-sm:10px;--radius-md:16px;--radius-lg:22px;--radius-pill:999px;--fs-h1:68px;--fs-h2:42px;--fs-body:22px;--fs-pill:18px;--type-display:'Plus Jakarta Sans','Inter',system-ui,sans-serif;--type-body:'Inter',system-ui,sans-serif;--type-mono:'JetBrains Mono','Cascadia Code',monospace;--screen-bg:radial-gradient(circle at 86% 2%, rgba(255,255,255,.40), transparent 46%), radial-gradient(circle at 6% 106%, #9cb4ff, transparent 52%), linear-gradient(142deg, #3144ae, #455dc9 64%);--tile-gradient:radial-gradient(circle at 84% 12%, rgba(255,255,255,.42), transparent 46%), linear-gradient(135deg, #455dc9, #3144ae);--glass-blur:0px;--glass-alpha:0;--outer-pad:64px;--col-gap:48px;--hero-panel-w:468px;--hero-mockup-w:636px}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:var(--type-body);color:var(--ink-strong);
+  background:
+    radial-gradient(circle at 88% -8%, color-mix(in srgb,var(--accent-300) 55%, transparent), transparent 42%),
+    radial-gradient(circle at -6% 108%, color-mix(in srgb,var(--accent-300) 40%, transparent), transparent 48%),
+    var(--bg-page);
+  display:flex;align-items:flex-start;justify-content:center;padding:72px 24px}
+.card{width:100%;max-width:560px}
+.brand{display:flex;align-items:center;gap:11px;margin-bottom:30px}
+.brand .gl{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;
+  background:linear-gradient(145deg,var(--accent-500),var(--accent-700));box-shadow:0 12px 26px -10px var(--accent-700)}
+.brand .gl svg{width:22px;height:22px}
+.brand .nm{font:800 19px/1 var(--type-display);letter-spacing:-.01em}
+.brand .tag{margin-left:auto;font:600 12px/1 var(--type-mono);color:var(--accent-700);
+  background:var(--accent-100);padding:7px 11px;border-radius:999px}
+h1{font:800 34px/1.12 var(--type-display);letter-spacing:-.02em;margin:0 0 10px}
+.sub{font:500 15px/1.5 var(--type-body);color:var(--ink-muted);margin:0 0 30px;max-width:440px}
+.steps{display:flex;flex-direction:column;gap:12px}
+.step{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;border-radius:18px;
+  background:var(--bg-surface);border:1px solid var(--border);box-shadow:var(--shadow-card)}
+.step .num{flex:none;width:26px;height:26px;border-radius:999px;color:#fff;font:800 13px/1 var(--type-mono);
+  display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,var(--accent-500),var(--accent-700))}
+.step .sic{flex:none;width:26px;height:26px;color:var(--accent-700);margin-top:-1px}
+.step .sic svg{width:24px;height:24px}
+.step .stx{display:flex;flex-direction:column;gap:3px}
+.step .stx b{font:700 15px/1.3 var(--type-body)}
+.step .stx>span{font:500 13.5px/1.5 var(--type-body);color:var(--ink-muted)}
+.mini{display:inline-block;width:15px;height:15px;vertical-align:-3px;color:var(--accent-700)}
+.mini svg{width:15px;height:15px}
+.foot{margin-top:26px;font:500 13px/1.5 var(--type-body);color:var(--ink-muted)}
+.foot b{color:var(--ink-strong);font-weight:700}
+@media (max-width:520px){h1{font-size:27px}body{padding:40px 16px}}
+</style></head>
+<body><div class="card">
+  <div class="brand"><span class="gl"><svg width="24" height="24" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><g fill="#fff"><rect x="38" y="42" width="52" height="7" rx="3.5"/><rect x="38" y="58" width="52" height="7" rx="3.5"/><rect x="38" y="74" width="30" height="7" rx="3.5"/></g></svg></span><span class="nm">QuickGist</span><span class="tag">Installed</span></div>
+  <h1>You're all set 🎉</h1>
+  <p class="sub">Thanks for installing QuickGist. Here's how to start turning long pages into a quick gist.</p>
+  <div class="steps"><div class="step">
+        <span class="num">1</span>
+        <span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg></span>
+        <span class="stx"><b>Pin it for one-click access</b><span>Click the puzzle icon <span class="mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11H19a2 2 0 0 1-2-2V7.5a2.5 2.5 0 1 0-5 0V9a2 2 0 0 1-2 2H8.5a2.5 2.5 0 1 0 0 5H10a2 2 0 0 1 2 2v1.5a2.5 2.5 0 1 0 5 0V18a2 2 0 0 1 2-2h1.5a2.5 2.5 0 1 0 0-5z"/></svg></span> in the toolbar, then the pin <span class="mini"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg></span> next to QuickGist.</span></span>
+      </div><div class="step">
+        <span class="num">2</span>
+        <span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6"/></svg></span>
+        <span class="stx"><b>Open any article</b><span>Go to any news story, blog post, or long page you want the gist of.</span></span>
+      </div><div class="step">
+        <span class="num">3</span>
+        <span class="sic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span>
+        <span class="stx"><b>Click QuickGist, then Summarize</b><span>Get a clean TL;DR and the key points in seconds — that's it.</span></span>
+      </div></div>
+  <p class="foot">Your free plan includes <b>25 summaries a day</b>. Nothing to set up — just open an article and click <b>Summarize</b>.</p>
+</div></body></html>
